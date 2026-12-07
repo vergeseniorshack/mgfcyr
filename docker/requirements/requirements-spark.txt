@@ -1,0 +1,18 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+pyspark==4.1.1
+pandas
+numpy
+matplotlib
+seaborn
+notebook
+ipykernel
+pydeequ
+pytest
+pytest-spark
+findspark
+faker
+kafka-python
+clickhouse-connect
+structlog
+python-dotenv
+colorama

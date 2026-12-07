@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+clickhouse-connect>=0.8,<1
+pydantic-settings>=2.7,<3

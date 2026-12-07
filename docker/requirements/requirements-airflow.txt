@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+apache-airflow-providers-docker
+apache-airflow-providers-amazon
+pandas
+jdatetime
+minio
+faker
